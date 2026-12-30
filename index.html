@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Arpit Das - Electronics & Communication Engineering student, Java & Android developer, and creative builder.">
+    <title>Arpit Das | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Ambient Glass Background Orbs -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <!-- Ambient Mouse Glow -->
+    <div class="mouse-glow"></div>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            AD<span>.</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">☀</button>
+            <button id="menuToggle" class="menu-btn" aria-label="Toggle menu">☰</button>
+        </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main>
+
+        <!-- ================= HERO ================= -->
+        <section id="home" class="hero section">
+            <div class="hero-content reveal">
+                <p class="eyebrow">HELLO, I'M</p>
+
+                <h1>Arpit <span>Das</span></h1>
+
+                <h2>
+                    I build <span id="typingText"></span><span class="cursor">|</span>
+                </h2>
+
+                <p class="hero-description">
+                    Electronics &amp; Communication Engineering student at GNIT, Kolkata,
+                    exploring software development, Android apps, web technologies, and creative storytelling.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">View My Work ↗</a>
+                    <a href="#contact" class="btn secondary-btn">Let's Connect</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/arpitdas204-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/arpit-das-89aa55374/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="mailto:arpitdas204@gmail.com">Email</a>
+                </div>
+            </div>
+
+            <!-- CODE CARD -->
+            <div class="hero-code reveal">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <p>ArpitDas.java</p>
+                    </div>
+
+                    <pre><code>
+<span class="purple">class</span> <span class="blue">ArpitDas</span> {
+
+    <span class="purple">String</span> role = <span class="green">"Developer"</span>;
+    <span class="purple">String</span> branch = <span class="green">"ECE"</span>;
+
+    <span class="purple">void</span> build() {
+        learn();
+        create();
+        <span class="yellow">repeat();</span>
+    }
+}
+                    </code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT ================= -->
+        <section id="about" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">01 — ABOUT</p>
+                <h2>A little about <span>me.</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        I'm an Electronics &amp; Communication Engineering student at
+                        Guru Nanak Institute of Technology, Kolkata.
+                    </p>
+                    <p>
+                        I'm passionate about software development and enjoy turning ideas into
+                        practical digital products. My current focus is on Java, Android development,
+                        and interactive web applications.
+                    </p>
+                    <p>
+                        I believe the best way to learn technology is by actually building things,
+                        experimenting, debugging, and continuously improving.
+                    </p>
+                    <p>
+                        Outside technology, I'm deeply interested in
+                        visual design, and storytelling.
+                    </p>
+                </div>
+
+                <div class="stats reveal">
+                    <div class="stat-card">
+                        <h3>ECE</h3>
+                        <p>Engineering</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Java</h3>
+                        <p>Primary Language</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Android</h3>
+                        <p>App Development</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Creative</h3>
+                        <p>Beyond Code</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+        <section id="skills" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">02 — SKILLS</p>
+                <h2>Tools I <span>work with.</span></h2>
+            </div>
+
+            <div id="skillsGrid" class="skills-grid">
+                <!-- JavaScript generates the cards -->
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section id="projects" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">03 — PROJECTS</p>
+                <h2>Things I've <span>built.</span></h2>
+            </div>
+
+            <div class="filter-bar reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="android">Android</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="java">Java</button>
+            </div>
+
+            <div id="projectsGrid" class="projects-grid">
+                <!-- JavaScript generates the project cards -->
+            </div>
+        </section>
+
+        <!-- ================= EXPERIENCE ================= -->
+        <section id="experience" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">04 — EXPERIENCE</p>
+                <h2>Experience &amp; <span>learning.</span></h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <p class="timeline-date">JUL 2026 — OCT 2026</p>
+                        <h3>Java &amp; Android Development Intern — InternsElite</h3>
+                        <p>
+                            Built practical Android applications in Java using Android Studio,
+                            strengthening skills in UI design, app lifecycle, and version control.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <p class="timeline-date">CERTIFICATIONS</p>
+                        <h3>Technical Learning</h3>
+                        <p>
+                            NPTEL Programming in Java from IIT Kharagpur (Elite), along with
+                            Data Analytics with Python and Java Full Stack training.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section id="contact" class="section contact-section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">05 — CONTACT</p>
+                <h2>Let's build something <span>interesting.</span></h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <p>
+                        Have an opportunity, project idea, or just want to connect?
+                        Send me a message or reach out on LinkedIn.
+                    </p>
+
+                    <a href="mailto:arpitdas204@gmail.com" class="email-link">
+                        arpitdas204@gmail.com ↗
+                    </a>
+                    <br>
+                    <a href="https://www.linkedin.com/in/arpit-das-89aa55374/" target="_blank" rel="noopener noreferrer" class="email-link">
+                        LinkedIn ↗
+                    </a>
+                </div>
+
+                <form id="contactForm" class="contact-form reveal">
+                    <input type="text" id="name" placeholder="Your name" required>
+                    <input type="email" id="email" placeholder="Your email" required>
+                    <textarea id="message" rows="5" placeholder="Your message" required></textarea>
+                    <button type="submit" class="btn primary-btn">Send Message ↗</button>
+                    <p id="formMessage" class="form-message"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>© <span id="year"></span> Arpit Das. Built with HTML, CSS &amp; JavaScript.</p>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
